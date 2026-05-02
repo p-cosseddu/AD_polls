@@ -2,7 +2,7 @@ import string
 
 user_path = "users"
 data_path = "polls"
-server_key = b"16_r4ndom_bytes!"
+server_key = b"chave_segreta_16"
 
 
 def validate_string(inp, lb=5, ub=64, charset=string.ascii_letters+string.digits):
